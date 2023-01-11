@@ -44,7 +44,7 @@ Text 1 Text 2 Text 3 Roman numbered lists:
 
 Text 1 Text 2 Text 3 Here are the styles for Notes and warnings.
 
-<span style="color:blue">Note: Notes are marked in the color blue.</span>
+<span style="color:white">Note: Notes are marked in the color blue.</span>
 
 Warning: Warning messages are marked in color red.
 
