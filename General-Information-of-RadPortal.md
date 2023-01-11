@@ -48,6 +48,11 @@ Text 1 Text 2 Text 3 Here are the styles for Notes and warnings.
 
 Warning: Warning messages are marked in color red.
 
++ some-text +
+- some-text -
+# some-text #
+* some-text *
+
 **1.6 Images**
 
 ![image](https://user-images.githubusercontent.com/120625923/211728629-9cf6f94c-ace5-4769-a543-ea08be06b70f.png)
